@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1",
+    "name": "张三",
+    "position": "销售经理",
+    "department": "销售部",
+    "phone": "13800010001",
+    "email": "zhangsan@example.com"
+  },
+  {
+    "id": "2",
+    "name": "李四",
+    "position": "软件工程师",
+    "department": "技术部",
+    "phone": "13800010002",
+    "email": "lisi@example.com"
+  },
+  {
+    "id": "3",
+    "name": "王五",
+    "position": "人事专员",
+    "department": "人力资源部",
+    "phone": "13800010003",
+    "email": "wangwu@example.com"
+  }
+]
+
+

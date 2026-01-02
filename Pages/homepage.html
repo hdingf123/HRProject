@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HRM 移动应用首页</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                primary: "#4F46E5",
+                "background-light": "#F9FAFB",
+                "background-dark": "#111827",
+                "card-light": "#FFFFFF",
+                "card-dark": "#1F2937",
+                "text-light": "#111827",
+                "text-dark": "#F9FAFB",
+                "subtext-light": "#6B7280",
+                "subtext-dark": "#9CA3AF",
+              },
+              fontFamily: {
+                display: ["Roboto", "sans-serif"],
+              },
+              borderRadius: {
+                DEFAULT: "0.75rem",
+              },
+            },
+          },
+        };
+    </script>
+<style>
+        body {
+          font-family: 'Roboto', sans-serif;
+        }
+        .main-content {
+            padding-bottom: 72px;}
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="max-w-sm mx-auto bg-background-light dark:bg-background-dark shadow-lg rounded-lg overflow-hidden h-screen flex flex-col">
+<div class="p-4 flex-shrink-0">
+<header class="flex justify-between items-center mb-4">
+<button class="text-subtext-light dark:text-subtext-dark">
+<span class="material-icons">menu</span>
+</button>
+<div class="flex-grow mx-4">
+<div class="relative">
+<span class="material-icons absolute left-3 top-1/2 -translate-y-1/2 text-subtext-light dark:text-subtext-dark">search</span>
+<input class="w-full bg-gray-200 dark:bg-gray-700 border-none rounded-full pl-10 pr-4 py-2 text-text-light dark:text-text-dark placeholder-subtext-light dark:placeholder-subtext-dark focus:ring-primary focus:border-primary" placeholder="搜索..." type="text"/>
+</div>
+</div>
+<img alt="User avatar" class="w-10 h-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB01S-eF8B5JTv0R8AiT3pvRGaSUL7yIdlp74zv0lmRejjlWZnK1qqbbtYZu84iidiIQJLZTQFaal7Pp-5PIMCnppBjspaiquintw9eLVpBCkCCcJXi-7NRN6EBKqSEI3ftlb8H4bpzM8lUYv7SrJsktNVr6P1l9iiNx0K2TwASVBhNLT6HO8om80RcwQCeRvaURygoUvhUsMhGw8m0IdUIDGNQDbRhlPMIxqOyBePvpzFK9ftDURh7LyAtnY-W-ewcfFigobUS9wg"/>
+</header>
+</div>
+<div class="flex-grow overflow-y-auto main-content px-4">
+<div class="bg-primary rounded-lg p-6 mb-4 relative overflow-hidden">
+<div class="absolute -right-10 -bottom-10 w-32 h-32 bg-white/20 rounded-full"></div>
+<div class="absolute -left-5 top-5 w-16 h-16 bg-white/20 rounded-full"></div>
+<h2 class="text-white text-xl font-bold mb-2">通知公告</h2>
+<p class="text-white/80 text-sm">您有 3 条未读通知。</p>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="bg-card-light dark:bg-card-dark rounded-lg p-4 flex flex-col items-center justify-center text-center shadow">
+<span class="material-icons text-primary text-3xl mb-2">event_available</span>
+<h3 class="font-semibold text-text-light dark:text-text-dark">考勤管理</h3>
+<p class="text-xs text-subtext-light dark:text-subtext-dark">打卡与记录</p>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg p-4 flex flex-col items-center justify-center text-center shadow">
+<span class="material-icons text-primary text-3xl mb-2">payments</span>
+<h3 class="font-semibold text-text-light dark:text-text-dark">工资查询</h3>
+<p class="text-xs text-subtext-light dark:text-subtext-dark">查看工资条</p>
+</div>
+</div>
+<div class="space-y-3">
+<h3 class="text-lg font-semibold text-text-light dark:text-text-dark px-1">常用功能</h3>
+<a class="flex items-center p-3 bg-card-light dark:bg-card-dark rounded-lg shadow transition-transform hover:scale-105" href="#">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+<span class="material-icons text-primary">event_note</span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-text-light dark:text-text-dark">请假申请</p>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">发起新的请假流程</p>
+</div>
+<span class="material-icons text-subtext-light dark:text-subtext-dark">chevron_right</span>
+</a>
+<a class="flex items-center p-3 bg-card-light dark:bg-card-dark rounded-lg shadow transition-transform hover:scale-105" href="#">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+<span class="material-icons text-primary">approval</span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-text-light dark:text-text-dark">审批中心</p>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">处理待办审批</p>
+</div>
+<span class="material-icons text-subtext-light dark:text-subtext-dark">chevron_right</span>
+</a>
+<a class="flex items-center p-3 bg-card-light dark:bg-card-dark rounded-lg shadow transition-transform hover:scale-105" href="#">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+<span class="material-icons text-primary">work_history</span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-text-light dark:text-text-dark">加班申请</p>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">申请加班或查看记录</p>
+</div>
+<span class="material-icons text-subtext-light dark:text-subtext-dark">chevron_right</span>
+</a>
+<a class="flex items-center p-3 bg-card-light dark:bg-card-dark rounded-lg shadow transition-transform hover:scale-105" href="#">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
+<span class="material-icons text-primary">business_center</span>
+</div>
+<div class="flex-grow">
+<p class="font-semibold text-text-light dark:text-text-dark">出差申请</p>
+<p class="text-sm text-subtext-light dark:text-subtext-dark">出差报备与审批</p>
+</div>
+<span class="material-icons text-subtext-light dark:text-subtext-dark">chevron_right</span>
+</a>
+</div>
+</div>
+<footer class="fixed bottom-0 left-0 right-0 max-w-sm mx-auto bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center text-primary w-full py-1 rounded-lg" href="#">
+<span class="material-icons">home</span>
+<span class="text-xs font-medium">首页</span>
+</a>
+<a class="flex flex-col items-center text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-primary w-full py-1 rounded-lg" href="#">
+<span class="material-icons">chat_bubble_outline</span>
+<span class="text-xs font-medium">消息</span>
+</a>
+<a class="flex flex-col items-center text-subtext-light dark:text-subtext-dark hover:text-primary dark:hover:text-primary w-full py-1 rounded-lg" href="#">
+<span class="material-icons">person</span>
+<span class="text-xs font-medium">我的</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

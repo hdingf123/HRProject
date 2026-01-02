@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>员工列表</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1173d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter", "Noto Sans", "sans-serif"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex flex-col flex-1">
+<header class="sticky top-0 z-10 bg-background-light dark:bg-background-dark p-4 pb-2">
+<div class="flex items-center justify-between">
+<h1 class="text-2xl font-bold text-slate-900 dark:text-white">员工列表</h1>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-4 flex items-center gap-2">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full rounded-full border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 py-2.5 pl-10 pr-4 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-primary focus:ring-primary" placeholder="搜索员工姓名、部门或职位" type="text"/>
+</div>
+<button class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</header>
+<main class="flex-1 px-4 py-4">
+<div class="flex flex-col gap-3">
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white dark:bg-slate-800 p-3 shadow-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-700">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Employee portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJk_yuSFbuK_1aJ1ICKJOuUWGvjP4zdPbeoQnozID7VYVZGky8Qp78BDX6UWXRxsNDQbvijMxkLp4cGRDfcdsWUII6xD4AfV-rWKEH6-09ZptDHD_S1Z0JQNuKUCLmSg6dbraoUPjXDZMusNcX_Y3T9bqaLbk3jWMPTBL5QS3y3UxcbGsSmrVQsFcXv1RgvEDuKn6LUg3u2oA910MEGyMpdBsfsPEIAtUFQ9j41mE-UWmeK_1P9kq80QoHGvRGhPJUVBoa_PLK"/>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-900 dark:text-white">张三</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">销售部 - 销售经理</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white dark:bg-slate-800 p-3 shadow-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-700">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Employee portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5zOIi2plqWqPuUDMzvvL3_fMvgnxYa90tj54eZa3c5fRjvM12wswECt5_WwHRkI-TNWnFWWAILkQxLbMcrcGuiHXRf_f43QmI0jk5LhtXy2Lcob2kLrw4yfoxJ6LsF0fVxwQbcZjalugf7BZ9MVyb-i8G9BeUv_e7Fq0a2AKhm9UyAYQ9MRB0OVc84XzQ9rN5_saq2PKji-SLBSpY6-6pUV3n4Lem4UBCvt7r2Q0FbD_K0y2ka87I8m0cQ2I0zCcpMdPoeFxs"/>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-900 dark:text-white">李四</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">技术部 - 软件工程师</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white dark:bg-slate-800 p-3 shadow-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-700">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Employee portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxvytjxE9QI4smw2QQ7mALl5DtobWjgAAVtWSGI8zMxZU_rIjlOiMdN2Wm3mKxj_LcqAn6EkjYbbckr_LBruSQLgiWN_TNbND6KTv4x23r7xH3rT4ivEflfLhVMJnZELlHzyrg1aulCTEYvXXNtI0_ACaon83nSo18_GxvPa69-RTkfcmtTFuCyiL8keCT09TxQwgUxStvljhgSiG5jXiK4Bb7wZ0W5KcKM5saF10uLefdrYwWxD6eeRRz_S_DxC9VH4Kps2tE"/>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-900 dark:text-white">王五</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">市场部 - 市场专员</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white dark:bg-slate-800 p-3 shadow-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-700">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Employee portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2c9BbgPDmepWbI4Vr3I2Yaj1-y5tUXrt4kqkeZRJxuq9PytIVQH21r7k7dFmaz4LIVHbgPKzeccfo7JehuUQWDwRZN7swFvqmZvPIJ4mz3qMre7MrEhqv6AQqkB9pa_v3shk5tWkpYrIZAxgpFc-ihryWvQ6E7PHbXcBqYMwE1Orv3Lce5rD5jilxNTyD8iYn3D30CakdqmI2CneH4SDbv6B6h0uuVKckL-5VmHO00CE7Oh-6MIMRKWNrzYnmPZxA_ia4LdB9"/>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-900 dark:text-white">赵六</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">人力资源部 - 招聘专员</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white dark:bg-slate-800 p-3 shadow-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-700">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Employee portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsqWaAsbciF7vwY4NCL_9Emtw_XACTxs-0DPLoPUWdYAwvCks7LqDMufScTI_2ODvhtGqKpZIdCrwbyX5WnYYg_Ddv0I8VAbvxALINOR-YxDVBssy4FuO5-Co8q5QoSLUnZg5lXnjqcRbO7zb45E_iYaC5cf3vvbhTzYxoRtWU6r_2Z6wQx-_ckd9DqezXLoIFPH13WOY52gbCN1jv6FyfvoCp8HaclgHY9LLLkweuQAxpoo5Xul85FWdU0sHOxJFfM5ZWyGic"/>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-900 dark:text-white">孙七</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">财务部 - 会计</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded-xl bg-white dark:bg-slate-800 p-3 shadow-sm transition-all hover:bg-slate-50 dark:hover:bg-slate-700">
+<img class="h-14 w-14 rounded-full object-cover" data-alt="Employee portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3xZOCG6p4ukXs5eqAoRjLctz8Q5ws2uhQ_kJ1kixzXUgCSffv5Hz6JuGp__NMbfm5r8FvzeZ0TeFv8OwL31GwguHHaPQ4vERcRQpegP7xm1nkh1OZxtAW1dOm7e1ontJnu7B5mipfooc0VtBevPjdpwT4BG97o-VX1nivg7vc9tLq1olRhfSRS3F8vd9nyGUo185HIQStCIx8QqG-WmfraWEdPO3rCXH991dQLwP7VJ6aAAlkZ4FIjMqAaeUr2uZgJR2cKGxL"/>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-900 dark:text-white">周八</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">产品部 - 产品经理</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+</main>
+</div>
+<footer class="sticky bottom-0 border-t border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark">
+<nav class="flex items-center justify-around px-2 py-1">
+<a class="flex flex-col items-center justify-center gap-1 p-2 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium">首页</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 rounded-full p-2 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+<p class="text-xs font-medium">员工</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">approval</span>
+<p class="text-xs font-medium">审批</p>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium">我的</p>
+</a>
+</nav>
+</footer>
+</div>
+</body></html>
